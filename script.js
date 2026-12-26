@@ -102,8 +102,8 @@ $$('[data-n]').forEach(b => b.onclick = () => n.value = Math.min(50, Math.max(1,
 $('#rsvp').onsubmit = e => {
   e.preventDefault(); const who = $('#who').value.trim(); if (!who) return;
   const t = root.dataset.lang === 'hi'
-    ? `नमस्ते! हेमन्त एवं तृप्ति के शुभ विवाह (12 फरवरी 2027) में हम पधार रहे हैं।\nपरिवार: ${who}\nअतिथि: ${n.value}`
-    : `Namaste! We will join the wedding of Hemant & Tripti on 12 February 2027.\nFamily: ${who}\nGuests: ${n.value}`;
+    ? `नमस्ते! हिमांशु एवं तृप्ति के शुभ विवाह (12 फरवरी 2027) में हम पधार रहे हैं।\nपरिवार: ${who}\nअतिथि: ${n.value}`
+    : `Namaste! We will join the wedding of Himanshu & Trapti on 12 February 2027.\nFamily: ${who}\nGuests: ${n.value}`;
   open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`, '_blank', 'noopener');
 };
 

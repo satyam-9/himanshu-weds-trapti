@@ -113,7 +113,7 @@ main>section.invite:not(.hero){padding-inline:16px}
   background:url(assets/card-top.svg) top/100% var(--t) no-repeat,url(assets/card-foot.svg) bottom/100% var(--f) no-repeat,url(assets/card-side.svg) 0 calc(var(--t) - 1px)/100% calc(100% - var(--t) - var(--f) + 2px) no-repeat}
 .card>*{position:relative;z-index:1}
 .crest{position:relative;width:112px;margin:0 auto 14px}
-.crest svg{position:absolute;inset:0;width:100%;height:100%;text-anchor:middle;fill:#f3ddb4;font:500 26px "EB Garamond",serif;letter-spacing:3.5px}
+.crest svg{position:absolute;inset:0;width:100%;height:100%;text-anchor:middle;fill:#f3ddb4;font:500 23px "EB Garamond",serif;letter-spacing:2px}
 .crest .ht{font-size:104px;letter-spacing:0}
 .big{width:150px;margin:20px auto 10px}
 .ganesh{color:var(--gold);font-family:"Tiro Devanagari Hindi",serif;font-size:19px}
