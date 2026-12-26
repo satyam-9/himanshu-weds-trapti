@@ -125,6 +125,7 @@ h3{font:400 calc(52px*var(--k))/1 var(--script);margin:20px 0 8px;white-space:no
 .with{font:400 calc(33px*var(--k))/1 var(--script);margin-top:18px}
 [data-lang=hi] .with{line-height:1.5}
 .end{margin-top:26px}
+[data-lang=hi] .card .it{font-size:min(19px,4.5vw);margin-inline:-14px}
 
 /* photos */
 main>section.gallery:not(.hero){max-width:none;padding-inline:0}
@@ -187,7 +188,7 @@ footer{padding-bottom:60px!important}
 
 /* soft entrance as each part scrolls in */
 .js .rise{opacity:0;transform:translateY(22px)}
-.js .rise.in{opacity:1;transform:none;transition:opacity 1s ease-out,transform 1s ease-out}
+.js .rise.seen{opacity:1;transform:none;transition:opacity 1s ease-out,transform 1s ease-out}
 @media(min-width:860px){.reel{justify-content:center;padding-inline:0}.gallery .small{display:none}}
 @media(min-width:700px){body{font-size:20px}h2{font-size:calc(60px*var(--k))}.floral{width:230px}}
 /* reduced motion: the same story told with plain fades, nothing slides or bobs */

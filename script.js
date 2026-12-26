@@ -109,6 +109,6 @@ $('#rsvp').onsubmit = e => {
 
 /* soft entrance */
 if (!calm) {
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -4% 0px' });
   $$('main>section:not(.hero)>*,li,footer>*').forEach(e => { if (!e.matches('ol,.after')) { e.classList.add('rise'); io.observe(e); } });
 }
