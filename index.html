@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<!--
+  HEMANT & TRIPTI: WEDDING INVITATION
+  To correct any text: each line appears twice, side by side.
+    class="en" = English      class="hi" = Hindi
+  Change both, save, refresh.
+
+  Photos: put groom.jpg, couple.jpg and bride.jpg in the "photos" folder. They appear by themselves.
+  Music:  replace assets/music.mp3 with your song (same file name).
+  Countdown date and the WhatsApp number for replies: first lines of script.js
+-->
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hemant & Tripti | 12 February 2027</title>
+<meta name="description" content="Singh Family welcomes you to the wedding of Hemant and Tripti. Friday, 12 February 2027, Krishna Van, Aligarh.">
+<meta property="og:title" content="Hemant &amp; Tripti | Wedding Invitation">
+<meta property="og:description" content="Singh Family welcomes you. Friday, 12 February 2027, Aligarh.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0a18">
+<link rel="icon" href="assets/crest.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italianno&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Amita:wght@400;700&family=Tiro+Devanagari+Hindi&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="arch" clipPathUnits="objectBoundingBox"><path transform="scale(.00333333 .00238095)" d="M4 416V118L4.0 118.0C4.0 95.6 5.5 83.3 17.1 77.7A36.1 36.1 0 0 1 62.4 44.1A36.9 36.9 0 0 1 116.4 23.9Q141.2 20.6 150.0 6.0Q158.8 20.6 183.6 23.9A36.9 36.9 0 0 1 237.6 44.1A36.1 36.1 0 0 1 282.9 77.7C294.5 83.3 296.0 95.6 296.0 118.0V416Z"/></clipPath></svg>
+
+<nav class="tools">
+  <button id="lang" type="button"><span class="en" lang="hi" aria-label="हिन्दी में देखें">हि</span><span class="hi" lang="en" aria-label="View in English">En</span></button>
+  <button id="music" type="button" aria-pressed="false" aria-label="Music"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M9 4.5v10.1a3.4 3.4 0 1 0 2 3.1V8.6l7-1.7v5.7a3.4 3.4 0 1 0 2 3.1V2z"/><path class="mute" d="M3 3l18 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+</nav>
+<audio id="song" src="assets/music.mp3" loop preload="none"></audio>
+
+<main>
+<!-- ============ THE LAMP ============ -->
+<section class="hero" id="hero">
+  <div class="stage">
+    <picture class="s0"><source media="(min-aspect-ratio:3/5)" srcset="assets/alcove-wide-0.webp"><img src="assets/alcove-tall-0.webp" alt=""></picture>
+    <picture class="s1"><source media="(min-aspect-ratio:3/5)" srcset="assets/alcove-wide-1.webp"><img src="assets/alcove-tall-1.webp" alt=""></picture>
+    <picture class="s2"><source media="(min-aspect-ratio:3/5)" srcset="assets/alcove-wide-2.webp"><img src="assets/alcove-tall-2.webp" alt=""></picture>
+    <picture class="s3"><source media="(min-aspect-ratio:3/5)" srcset="assets/alcove-wide-3.webp"><img src="assets/alcove-tall-3.webp" alt=""></picture>
+    <canvas id="flame" width="240" height="440" aria-hidden="true"></canvas>
+    <p class="greet" aria-hidden="true"><span class="en">Singh Family<br>Welcomes You</span><span class="hi">सिंह परिवार<br>आपका स्वागत<br>करता है</span></p>
+    <div class="words">
+      <p class="w fam"><span class="en">Singh Family<br>Welcomes You</span><span class="hi">सिंह परिवार<br>आपका स्वागत करता है</span></p>
+      <p class="w sm"><span class="en">to the wedding of</span><span class="hi">शुभ विवाह</span></p>
+      <h1><span class="w nm"><span class="en">Hemant</span><span class="hi">हेमन्त</span></span><span class="w amp"><span class="en">&amp;</span><span class="hi">एवं</span></span><span class="w nm"><span class="en">Tripti</span><span class="hi">तृप्&zwj;ति</span></span></h1>
+      <img class="w fl" src="assets/floral.svg" alt="">
+      <p class="w caps"><span class="en">12 February 2027<br>Aligarh</span><span class="hi">12 फरवरी 2027<br>अलीगढ़</span></p>
+    </div>
+    <p class="pre"><span class="en">You’re invited</span><span class="hi">सादर आमंत्रण</span></p>
+    <p class="tap"><span class="en">Tap to light the lamp</span><span class="hi">दीप जलाने के लिए स्पर्श करें</span></p>
+    <p class="cue"><span class="en">Scroll down</span><span class="hi">नीचे देखें</span></p>
+  </div>
+  <button id="light" type="button" aria-label="Tap to light the lamp / दीप जलाएँ"></button>
+</section>
+
+<!-- ============ DATE ============ -->
+<section class="date">
+  <h2><span class="en">The Date</span><span class="hi">शुभ तिथि</span></h2><img class="floral" src="assets/floral.svg" alt="">
+  <p class="hint"><button id="reveal" type="button"><span class="en">Scratch to reveal the date</span><span class="hi">तिथि देखने के लिए खुरचें</span></button></p>
+  <div class="tiles">
+    <div><span class="tile"><b>12</b><canvas width="240" height="260"></canvas></span><small><span class="en">Day</span><span class="hi">दिन</span></small></div>
+    <div><span class="tile"><b class="mon"><span class="en">February</span><span class="hi">फरवरी</span></b><canvas width="240" height="260"></canvas></span><small><span class="en">Month</span><span class="hi">माह</span></small></div>
+    <div><span class="tile"><b>2027</b><canvas width="240" height="260"></canvas></span><small><span class="en">Year</span><span class="hi">वर्ष</span></small></div>
+  </div>
+  <div class="after">
+    <p><span class="en">Friday, from 6 PM</span><span class="hi">शुक्रवार, सायं 6 बजे से</span></p>
+    <a class="ul" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Hemant%20%26%20Tripti%20Wedding&amp;dates=20270212T123000Z/20270212T183000Z&amp;location=Krishna%20Van%2C%20Mukandpur%20Chauraha%2C%20Agra%20Road%2C%20Aligarh&amp;details=https%3A%2F%2Fmaps.app.goo.gl%2FZfuNKa7GQT4VcNJq5"><span class="en">Add to calendar</span><span class="hi">कैलेंडर में जोड़ें</span></a>
+  </div>
+</section>
+
+<!-- ============ INVITATION ============ -->
+<section class="invite">
+  <div class="card">
+    <div class="crest"><img src="assets/crest.svg" alt=""><svg viewBox="0 0 300 300" aria-hidden="true"><path id="cu" d="M40 150a110 110 0 0 1 220 0" fill="none"/><path id="cl" d="M26 150a124 124 0 0 0 248 0" fill="none"/><text><textPath href="#cu" startOffset="50%">HEMANT &amp; TRIPTI</textPath></text><text><textPath href="#cl" startOffset="50%">12 · 02 · 2027</textPath></text><g class="ht"><text x="121" y="186">H</text><text x="181" y="186">T</text></g></svg></div>
+    <p class="ganesh" lang="hi">॥ श्री गणेशाय नमः ॥</p><img class="floral" src="assets/floral.svg" alt="">
+    <p class="it"><span class="en">With the blessings of our elders,<br>you are invited to the wedding of</span><span class="hi">परमपिता परमात्मा की असीम अनुकम्पा से<br>आप सादर आमंत्रित हैं</span></p>
+    <h3><span class="en">Hemant Singh</span><span class="hi">हेमन्त सिंह</span></h3>
+    <p class="caps"><span class="en"><i>Son of</i>Smt. Mamta Singh &amp;<br>Th. Rajpal Singh Jadaun</span><span class="hi"><i>सुपुत्र</i>श्रीमती ममता सिंह एवं<br>ठा. राजपाल सिंह जादौन</span></p>
+    <p class="with"><span class="en">with</span><span class="hi">संग</span></p>
+    <h3><span class="en">Tripti Jadaun</span><span class="hi">तृप्&zwj;ति जादौन</span></h3>
+    <p class="caps"><span class="en"><i>Daughter of</i>Smt. Suman Singh &amp;<br>Th. Akhilesh Kumar Singh</span><span class="hi"><i>सुपुत्री</i>श्रीमती सुमन सिंह एवं<br>ठा. अखिलेश कुमार सिंह</span></p>
+    <p class="it end"><span class="en">Friday, 12 February 2027<br>Krishna Van, Agra Road, Aligarh</span><span class="hi">शुक्रवार, 12 फरवरी 2027<br>कृष्णा वन, आगरा रोड, अलीगढ़</span></p>
+  </div>
+</section>
+
+<!-- ============ PHOTOS ============ -->
+<section class="gallery">
+  <h2><span class="en">The Couple</span><span class="hi">वर एवं वधू</span></h2><img class="floral" src="assets/floral.svg" alt="">
+  <div class="reel" id="reel" tabindex="0" aria-label="Photos">
+    <figure><div class="pic"><div class="in"><img class="ph" src="assets/card-groom.svg" alt=""><img class="photo" src="photos/groom.jpg" alt="Hemant"></div></div><figcaption><span class="en">Hemant</span><span class="hi">हेमन्त</span></figcaption></figure>
+    <figure><div class="pic"><div class="in"><img class="ph wide" src="assets/card-hands-gold.svg" alt=""><img class="photo" src="photos/couple.jpg" alt="Hemant and Tripti"></div></div><figcaption><span class="en">Hemant &amp; Tripti</span><span class="hi">हेमन्त एवं तृप्&zwj;ति</span></figcaption></figure>
+    <figure><div class="pic"><div class="in"><img class="ph" src="assets/card-bride.svg" alt=""><img class="photo" src="photos/bride.jpg" alt="Tripti"></div></div><figcaption><span class="en">Tripti</span><span class="hi">तृप्&zwj;ति</span></figcaption></figure>
+  </div>
+  <p class="it small"><span class="en">Swipe to see more</span><span class="hi">और देखने के लिए स्वाइप करें</span></p>
+</section>
+
+<!-- ============ FUNCTIONS ============ -->
+<section class="events">
+  <h2><span class="en">The Celebrations</span><span class="hi">मांगलिक कार्यक्रम</span></h2><img class="floral" src="assets/floral.svg" alt="">
+  <p class="caps day"><span class="en">Friday, 12 February 2027</span><span class="hi">शुक्रवार, 12 फरवरी 2027</span></p>
+  <ol>
+    <li><div class="th"><img src="assets/horse.svg" alt=""></div><div class="tx"><time><span class="en">4 PM</span><span class="hi">सायं 4 बजे</span></time><h4><span class="en">Ghudchadhi</span><span class="hi">घुड़चढ़ी</span></h4><p><span class="en">The groom rides out</span><span class="hi">वर की सवारी</span></p></div></li>
+    <li><div class="th"><img src="assets/elephant.svg" alt=""></div><div class="tx"><time><span class="en">5 PM</span><span class="hi">सायं 5 बजे</span></time><h4><span class="en">Baraat</span><span class="hi">बारात प्रस्थान</span></h4><p><span class="en">By bus from Vaishno South City to Krishna Van</span><span class="hi">बस द्वारा, वैष्णो साउथ सिटी से कृष्णा वन</span></p></div></li>
+    <li><div class="th line"><img src="assets/ico-thali-gold.svg" alt=""></div><div class="tx"><time><span class="en">6 PM</span><span class="hi">सायं 6 बजे</span></time><h4><span class="en">Preetibhoj</span><span class="hi">प्रीतिभोज</span></h4><p><span class="en">Wedding dinner at Krishna Van</span><span class="hi">कृष्णा वन में</span></p></div></li>
+    <li><div class="th line"><img src="assets/card-hands-gold.svg" alt=""></div><div class="tx"><time><span class="en">Night</span><span class="hi">रात्रि बेला</span></time><h4><span class="en">Panigrahan Sanskar</span><span class="hi">पाणिग्रहण संस्कार</span></h4><p><span class="en">The wedding rites</span><span class="hi">शुभ विवाह</span></p></div></li>
+  </ol>
+</section>
+
+<!-- ============ COUNTDOWN ============ -->
+<section class="count">
+  <h2 id="count-label"><span class="en">The celebration begins in</span><span class="hi">शुभ विवाह में शेष समय</span></h2><img class="floral" src="assets/floral.svg" alt="">
+  <div class="clock" id="count" role="timer">
+    <div><b data-u="d">00</b><span class="en">Days</span><span class="hi">दिन</span></div><i>:</i>
+    <div><b data-u="h">00</b><span class="en">Hours</span><span class="hi">घंटे</span></div><i>:</i>
+    <div><b data-u="m">00</b><span class="en">Minutes</span><span class="hi">मिनट</span></div><i>:</i>
+    <div><b data-u="s">00</b><span class="en">Seconds</span><span class="hi">सेकंड</span></div>
+  </div>
+</section>
+
+<!-- ============ LOCATION ============ -->
+<section class="place">
+  <h2><span class="en">Location</span><span class="hi">कार्यक्रम स्थल</span></h2><img class="floral" src="assets/floral.svg" alt="">
+  <p class="city"><span class="en">Krishna Van</span><span class="hi">कृष्णा वन</span></p>
+  <p><span class="en">Mukandpur Chauraha, Agra Road,<br>Aligarh</span><span class="hi">मुकन्दपुर चौराहा, आगरा रोड,<br>अलीगढ़</span></p>
+  <div class="mahal" aria-hidden="true"><i></i><i></i></div>
+  <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/ZfuNKa7GQT4VcNJq5"><span class="en">Open in Google Maps</span><span class="hi">गूगल मैप पर देखें</span></a>
+</section>
+
+<!-- ============ FAMILIES ============ -->
+<section class="fams">
+  <h2><span class="en">Our Families</span><span class="hi">हमारे परिवार</span></h2><img class="floral" src="assets/floral.svg" alt="">
+  <p class="caps thin"><span class="en">With the blessings of</span><span class="hi">शुभ आशीर्वाद</span></p>
+  <p><span class="en">Smt. Shakuntala Devi &amp;<br>Th. Mahipal Singh Jadaun</span><span class="hi">श्रीमती शकुन्तला देवी एवं<br>ठा. महीपाल सिंह जादौन</span></p>
+  <p><span class="en">Smt. Vitta Devi &amp;<br>Th. Virendra Pal Singh</span><span class="hi">श्रीमती विट्टा देवी एवं<br>ठा. वीरेन्द्र पाल सिंह</span></p>
+</section>
+
+<!-- ============ REPLY ============ -->
+<section class="rsvp">
+  <h2><span class="en">Will you join us?</span><span class="hi">आप पधार रहे हैं?</span></h2><img class="floral" src="assets/floral.svg" alt="">
+  <form id="rsvp">
+    <label for="who"><span class="en">Your family's name</span><span class="hi">आपके परिवार का नाम</span></label>
+    <input id="who" name="who" autocomplete="off" maxlength="60" required>
+    <div class="row"><span><span class="en">Guests</span><span class="hi">अतिथि संख्या</span></span><button type="button" data-n="-1" aria-label="Fewer">−</button><output id="n">2</output><button type="button" data-n="1" aria-label="More">+</button></div>
+    <button class="btn" type="submit"><span class="en">Send on WhatsApp</span><span class="hi">व्हाट्सऐप पर भेजें</span></button>
+  </form>
+  <p class="it small"><span class="en">This opens WhatsApp with your reply written out.<br>Nothing is sent until you press send.</span><span class="hi">व्हाट्सऐप में आपका उत्तर लिखा हुआ खुलेगा।<br>भेजें दबाने पर ही संदेश जाएगा।</span></p>
+  <p class="call"><span class="en">Or call</span><span class="hi">या फ़ोन करें</span> <a href="tel:+918972242896">8972242896</a> <a href="tel:+919759186222">9759186222</a></p>
+</section>
+
+<footer>
+  <img class="floral" src="assets/floral.svg" alt="">
+  <p><span class="en">With love,<br>Singh Family</span><span class="hi">सस्नेह,<br>सिंह परिवार</span></p>
+  <div class="crest big"><img src="assets/crest.svg" alt=""><svg viewBox="0 0 300 300" aria-hidden="true"><text><textPath href="#cu" startOffset="50%">HEMANT &amp; TRIPTI</textPath></text><text><textPath href="#cl" startOffset="50%">12 · 02 · 2027</textPath></text><g class="ht"><text x="121" y="186">H</text><text x="181" y="186">T</text></g></svg></div>
+  <h3><span class="en">Hemant &amp; Tripti</span><span class="hi">हेमन्त एवं तृप्&zwj;ति</span></h3>
+</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
